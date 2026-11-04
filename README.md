@@ -1,5 +1,5 @@
 # 💫 About Me:
-20 years old, BS Infotech student at CvSU- CCAT Campus
+21 years old, BS Infotech student at CvSU- CCAT Campus
 
 
 # 💻 Tech Stack:
