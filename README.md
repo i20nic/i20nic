@@ -7,7 +7,7 @@
 - Currently exploring new technologies and improving my technical skills
 - Always open to learning, collaborating, and taking on new challenges
 
-### 💻 What I'm Interested In
+### 💻 Interests
 - Web Development
 - UI/UX and Interface Design
 - System Analysis and Design
