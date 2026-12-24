@@ -1,5 +1,5 @@
 # 💫 About Me
-
+- 21 years old
 - 4th Year BS Information Technology student at Cavite State University – CCAT Campus
 - Interested in Web Development, System Design, and UI/UX Design
 - Passionate about Graphic Design, Digital Creativity, and Documentation
@@ -8,8 +8,9 @@
 - Always open to learning, collaborating, and taking on new challenges
 
 ### 💻 Interests
-- Web Development
 - UI/UX and Interface Design
+- Documentation
+- Web Development
 - System Analysis and Design
 - Database Management
 - Graphic Design and Digital Content Creation
